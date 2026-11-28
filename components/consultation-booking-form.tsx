@@ -11,7 +11,7 @@ const consultationTopics = [
   'Business strategy and planning',
   'Website and digital presence',
   'Digital marketing and social media',
-  'E-commerce setup',
+  'E-commerce website development',
   'B2B business setup',
   'Other',
 ]
@@ -77,7 +77,7 @@ export function ConsultationBookingForm() {
     const value = (name: string) => String(formData.get(name) ?? '').trim()
     const selectedDate = dates.find((date) => date.value === value('slotDate'))
     const message = [
-      'Hi BizEngine, I would like to request a business consultation booking.',
+      'Hi BizEngine, I would like to request a business consulting session.',
       '',
       `Consultation for: ${value('clientType')}`,
       `Name: ${value('name')}`,
@@ -95,7 +95,7 @@ export function ConsultationBookingForm() {
 
     setDrafts({
       whatsapp: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,
-      email: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactEmail)}&su=${encodeURIComponent('Business consultation booking request')}&body=${encodeURIComponent(message)}`,
+      email: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactEmail)}&su=${encodeURIComponent('Business consulting session request')}&body=${encodeURIComponent(message)}`,
     })
   }
 

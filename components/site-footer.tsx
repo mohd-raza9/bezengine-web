@@ -34,9 +34,9 @@ export function SiteFooter() {
           </div>
           <div>
             <h3>What we do</h3>
-            <a href="/services">Website designing</a>
+            <a href="/services">Website development</a>
             <a href="/services">Digital marketing</a>
-            <a href="/services">E-commerce solutions</a>
+            <a href="/services">Website maintenance and support</a>
             <a href="/services">Business consulting</a>
           </div>
           <div className="footer-contact">

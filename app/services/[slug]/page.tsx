@@ -20,7 +20,7 @@ export default async function ServiceDetailPage({
 
   if (!service) notFound()
 
-  const isConsultation = service.slug === services['business-consultation'].slug
+  const isBusinessConsulting = service.slug === services['business-consultation'].slug
   const serviceMessageUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(`Hi BizEngine, I'd like to know more about ${service.title}.`)}`
 
   return (
@@ -34,8 +34,8 @@ export default async function ServiceDetailPage({
             <h1>{service.title}<em> built around your goals.</em></h1>
             <p>{service.overview}</p>
             <div className="service-detail-actions">
-              {isConsultation ? (
-                <a className="button button-primary" href="#book-consultation">Choose a consultation slot <ArrowRight size={17} /></a>
+              {isBusinessConsulting ? (
+                <a className="button button-primary" href="#book-consultation">Book a consulting session <ArrowRight size={17} /></a>
               ) : (
                 <a className="button button-primary" href={serviceMessageUrl} target="_blank" rel="noopener noreferrer">
                   Talk about this service <ArrowRight size={17} />
@@ -81,11 +81,11 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
-      {isConsultation ? (
+      {isBusinessConsulting ? (
         <section className="consultation-booking-section" id="book-consultation">
           <div className="container">
             <div className="consultation-section-heading">
-              <span className="section-kicker">Business consultation</span>
+              <span className="section-kicker">Business consulting</span>
               <h2>Choose a time to <span>talk it through.</span></h2>
               <p>Share a few details and request a 30-minute slot. We&apos;ll confirm the time with you.</p>
               <span className="consultation-hours"><Clock3 size={15} /> Monday–Saturday · 10:00 AM–6:00 PM IST</span>

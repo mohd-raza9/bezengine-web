@@ -10,6 +10,7 @@ import {
   Target,
   Users,
 } from 'lucide-react'
+import Image from 'next/image'
 import { SiteFooter } from '../../components/site-footer'
 import { SiteHeader } from '../../components/site-header'
 import { whatsappUrl } from '../../lib/contact'
@@ -43,20 +44,16 @@ const values = [
 ]
 
 const capabilities = [
-  'Business websites and landing pages',
+  'Website development and maintenance',
   'Digital marketing and social media',
-  'E-commerce setup and training',
   'B2B platform setup and support',
-  'Business consultation and guidance',
+  'Business consulting and growth guidance',
   'Complete online business solutions',
 ]
 
-const founders = ['Noman Khan', 'Mohammad Aman']
-const team = [
-  { name: 'Rza', role: 'Technical Head' },
-  { name: 'Abu Bakr', role: 'Technical Head' },
-  { name: 'Amir', role: 'Marketing Head' },
-  { name: 'Sadia', role: 'Marketing Head' },
+const founders = [
+  { name: 'Noman Khan', image: '/founder2.jpeg' },
+  { name: 'Mohammad Aman', image: '/founder1.jpeg' },
 ]
 
 export default function AboutPage() {
@@ -91,14 +88,19 @@ export default function AboutPage() {
 
       <section className="about-intro">
         <div className="container about-intro-grid">
-          <div>
-            <span className="section-kicker">Who we are</span>
-            <h2>A practical partner for your <span>online journey.</span></h2>
+          <div className="about-intro-content">
+            <div>
+              <span className="section-kicker">Who we are</span>
+              <h2>A practical partner for your <span>online journey.</span></h2>
+            </div>
+            <div className="about-intro-copy">
+              <p>Growing a business online can feel like a lot to take on at once. You may need a website, better visibility, an online store, or simply a clearer plan for where to start.</p>
+              <p>BizEngine brings these needs together in one place. We listen first, explain your options in plain language, and help you move forward with solutions that fit your goals.</p>
+              <p>Based in Meerut and working with businesses at different stages, we want digital growth to feel more approachable, more useful, and easier to act on.</p>
+            </div>
           </div>
-          <div className="about-intro-copy">
-            <p>Growing a business online can feel like a lot to take on at once. You may need a website, better visibility, an online store, or simply a clearer plan for where to start.</p>
-            <p>BizEngine brings these needs together in one place. We listen first, explain your options in plain language, and help you move forward with solutions that fit your goals.</p>
-            <p>Based in Meerut and working with businesses at different stages, we want digital growth to feel more approachable, more useful, and easier to act on.</p>
+          <div className="about-intro-image" role="img" aria-label="About BizEngine">
+            <span className="about-image-caption">BizEngine <i /> About us</span>
           </div>
         </div>
       </section>
@@ -109,29 +111,22 @@ export default function AboutPage() {
             <span className="section-kicker">Our story</span>
             <h2>Making digital growth feel <span>within reach.</span></h2>
             <p>BizEngine brings practical digital support together in one place. Founded by Noman Khan and Mohammad Aman, our goal is to help businesses find a clear path from their next idea to their next opportunity.</p>
-            <p>Today, our technical and marketing team works together to make that journey simpler—with thoughtful solutions, open communication, and a focus on what helps each business move forward.</p>
+            <p>Today, we make that journey simpler—with thoughtful solutions, open communication, and a focus on what helps each business move forward.</p>
           </div>
           <div className="about-people">
             <div className="about-people-group">
               <span className="about-people-label">Founders</span>
               <div className="about-founder-list">
-                {founders.map((name, index) => (
+                {founders.map(({ name, image }, index) => (
                   <article className="about-person-card" key={name}>
-                    <span className="about-person-monogram">{name.split(' ').map((part) => part[0]).join('')}</span>
-                    <span><strong>{name}</strong><small>Founder</small></span>
-                    <span className="about-person-number">0{index + 1}</span>
-                  </article>
-                ))}
-              </div>
-            </div>
-            <div className="about-people-group">
-              <span className="about-people-label">The team</span>
-              <div className="about-team-grid">
-                {team.map(({ name, role }) => (
-                  <article className="about-team-card" key={name}>
-                    <span className="about-person-monogram">{name[0]}</span>
-                    <strong>{name}</strong>
-                    <small>{role}</small>
+                    <div className="about-founder-image">
+                      <Image className="about-founder-photo" src={image} alt={`${name}, founder of BizEngine`} width={600} height={720} />
+                      <span className="about-person-number">0{index + 1}</span>
+                    </div>
+                    <div className="about-person-details">
+                      <span className="about-founder-role">Co-founder</span>
+                      <strong>{name}</strong>
+                    </div>
                   </article>
                 ))}
               </div>

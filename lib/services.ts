@@ -1,15 +1,16 @@
 export const services = {
   'business-consultation': {
     slug: 'business-consultation',
-    title: 'Business Consultation',
-    shortDescription: 'Get practical guidance and a clear plan for your next business move.',
-    overview: 'Bring your business questions to a focused one-to-one consultation. We will understand your goals, discuss the challenges in front of you, and help you identify practical next steps across your digital presence and growth plans.',
+    title: 'Business Consulting',
+    shortDescription: 'Build a practical plan for sustainable growth, stronger operations, and your next business move.',
+    overview: 'Get clear, practical guidance for the decisions that move your business forward. We help you shape growth strategies, plan your next steps, navigate business setup, develop opportunities, and strengthen day-to-day operations.',
     highlights: [
-      'Review your goals, audience, and current business priorities.',
-      'Discuss digital presence, marketing, e-commerce, or B2B opportunities.',
-      'Leave with clear recommendations and actionable next steps.',
+      'Create business growth strategies grounded in your goals and market.',
+      'Develop a clear business plan and practical priorities.',
+      'Get guidance on business setup, development opportunities, and operations.',
+      'Leave with actionable recommendations and defined next steps.',
     ],
-    bestFor: 'Individuals, founders, and business teams looking for direction before investing time or budget in their next step.',
+    bestFor: 'Founders and growing businesses looking for expert direction, a stronger plan, or practical support with business operations.',
   },
   'complete-business-solutions': {
     slug: 'complete-business-solutions',
@@ -34,18 +35,6 @@ export const services = {
       'Improve how your catalogue and business offering are presented.',
     ],
     bestFor: 'Manufacturers, wholesalers, suppliers, and service providers who want to reach more business buyers online.',
-  },
-  'ecommerce-setup': {
-    slug: 'ecommerce-setup',
-    title: 'E-commerce Setup',
-    shortDescription: 'Get help setting up your online store and marketplace presence.',
-    overview: 'Start selling online with a store or marketplace setup shaped around your products and how you want to operate. We help you plan the essentials and understand the tools involved in managing your online sales.',
-    highlights: [
-      'Review store and marketplace options for your products.',
-      'Organise product, catalogue, and storefront information.',
-      'Get practical guidance for managing your online store.',
-    ],
-    bestFor: 'Businesses and creators preparing to sell products through an online store or marketplace.',
   },
   'digital-marketing': {
     slug: 'digital-marketing',
@@ -74,26 +63,15 @@ export const services = {
   'website-development': {
     slug: 'website-development',
     title: 'Website Development',
-    shortDescription: 'Create a responsive business website that builds trust and invites enquiries.',
-    overview: 'Give customers a clear place to learn about your business and take the next step. We shape responsive websites around your content, audience, and business goals.',
+    shortDescription: 'Build a responsive, polished website that represents your business and helps it grow.',
+    overview: 'Create a website that gives customers a clear way to understand your business, explore what you offer, and take the next step. We develop responsive business, e-commerce, and custom websites, with ongoing maintenance and support when you need it.',
     highlights: [
-      'Plan the pages and information your customers need.',
-      'Create a responsive website experience for mobile and desktop.',
-      'Make key services and contact options easy to find.',
+      'Business Website Development: present your company, services, and contact details professionally.',
+      'E-commerce Website Development: create an online shopping experience for your products.',
+      'Custom Website Development: build tailored pages and features around your requirements.',
+      'Website Maintenance and Support: keep your website updated, working smoothly, and supported.',
     ],
     bestFor: 'Businesses that need a new website or want to improve how their existing online presence works.',
-  },
-  'gst-services': {
-    slug: 'gst-services',
-    title: 'GST Services',
-    shortDescription: 'Get guidance with GST registration and related service requirements.',
-    overview: 'Understand the information and next steps involved in GST registration and related services. We help you get started and discuss what may be needed for your situation.',
-    highlights: [
-      'Discuss your registration needs and basic requirements.',
-      'Understand the information and documents to prepare.',
-      'Get guidance on practical next steps for your request.',
-    ],
-    bestFor: 'Individuals and businesses who want help understanding GST registration and related service requirements.',
   },
 } as const
 

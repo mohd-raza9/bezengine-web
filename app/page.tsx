@@ -4,18 +4,21 @@ import {
   ArrowRight,
   BarChart3,
   BriefcaseBusiness,
-  Check,
+  ClipboardList,
+  Compass,
   ExternalLink,
   Globe2,
+  Handshake,
   Layers3,
   MapPin,
   MessageCircle,
   Megaphone,
   Monitor,
-  ShoppingBag,
+  Settings2,
   ShieldCheck,
   Sparkles,
   Star,
+  TrendingUp,
   Users,
 } from 'lucide-react'
 import { SiteHeader } from '../components/site-header'
@@ -25,14 +28,20 @@ import { PortfolioShowcase } from '../components/portfolio-showcase'
 import { feedbackUrl, mapEmbedUrl, mapUrl, whatsappUrl } from '../lib/contact'
 
 const services = [
-  { icon: BriefcaseBusiness, title: 'Business Consultation', slug: 'business-consultation', text: 'Expert consultation and strategic guidance to grow your business.', featured: true },
+  { icon: BriefcaseBusiness, title: 'Business Consulting', slug: 'business-consultation', text: 'Practical guidance for growth strategies, business planning, and operations.', featured: true },
   { icon: Layers3, title: 'Complete Business Solutions', slug: 'complete-business-solutions', text: 'One place for all your online business and branding needs.' },
   { icon: Users, title: 'B2B Business Setup', slug: 'b2b-business-setup', text: 'IndiaMART and other B2B platform account setup & management.' },
-  { icon: ShoppingBag, title: 'E-Commerce Setup', slug: 'ecommerce-setup', text: 'Amazon, Flipkart, Meesho and online store setup services.' },
   { icon: Megaphone, title: 'Digital Marketing', slug: 'digital-marketing', text: 'Grow your business through social media and online marketing.' },
   { icon: MessageCircle, title: 'Social Media Management', slug: 'social-media-management', text: 'Professional management of Facebook, Instagram and other platforms.' },
-  { icon: Monitor, title: 'Website Development', slug: 'website-development', text: 'Professional business and company websites with responsive design.' },
-  { icon: Check, title: 'GST Services', slug: 'gst-services', text: 'Quick and hassle-free GST registration and related services.' },
+  { icon: Monitor, title: 'Website Development', slug: 'website-development', text: 'Business, e-commerce, and custom websites with ongoing support.', featured: true },
+]
+
+const consultingServices = [
+  { icon: TrendingUp, title: 'Business Growth Strategies', text: 'Identify the right opportunities, priorities, and practical steps to grow sustainably.' },
+  { icon: ClipboardList, title: 'Business Planning', text: 'Turn your goals into a clear plan with focused milestones and realistic next steps.' },
+  { icon: Compass, title: 'Business Setup Guidance', text: 'Get direction on the essentials of starting or structuring your business.' },
+  { icon: Handshake, title: 'Business Development', text: 'Strengthen your offer, customer relationships, and opportunities for growth.' },
+  { icon: Settings2, title: 'Operational Support', text: 'Improve day-to-day processes and make your business easier to run.' },
 ]
 
 const pillars = [
@@ -71,7 +80,37 @@ export default function Page() {
 
       <section className="section about" id="about"><div className="container about-grid"><div><div className="section-kicker">Why BizEngine</div><h2>Smart solutions for <span>ambitious businesses.</span></h2></div><div><p className="lead">BizEngine helps startups, entrepreneurs and businesses establish a powerful online presence through strategy, technology and hands-on execution.</p><a className="text-link" href="#services">Discover what we do <ArrowRight size={16} /></a></div></div><div className="container pillars">{pillars.map(({ icon: Icon, title, text }) => <article className="pillar" key={title}><div className="icon-tile"><Icon size={20} /></div><h3>{title}</h3><p>{text}</p></article>)}</div></section>
 
-      <section className="section services" id="services"><div className="container"><div className="services-heading"><div><div className="section-kicker">Our services</div><h2>Everything to move<br /><span>your business forward.</span></h2></div><p>From your first idea to your next milestone, we bring the expertise and execution to help you grow online.</p></div><div className="service-grid">{services.map(({ icon: Icon, title, text, featured, slug }) => <a className={`service-card ${featured ? 'featured' : ''}`} href={`/services/${slug}`} key={slug}><div className="service-icon"><Icon size={21} /></div><h3>{title}</h3><p>{text}</p><span className="service-card-arrow" aria-hidden="true"><ArrowRight size={17} /></span></a>)}</div></div></section>
+      <section className="section services" id="services">
+        <div className="container">
+          <div className="services-heading">
+            <div><div className="section-kicker">Our services</div><h2>Everything to move<br /><span>your business forward.</span></h2></div>
+            <p>From your first idea to your next milestone, we bring the expertise and execution to help you grow online.</p>
+          </div>
+          <div className="service-grid">
+            {services.map(({ icon: Icon, title, text, featured, slug }) => (
+              <a className={`service-card ${featured ? 'featured' : ''}`} href={`/services/${slug}`} key={slug}>
+                <div className="service-icon"><Icon size={21} /></div><h3>{title}</h3><p>{text}</p>
+                <span className="service-card-arrow" aria-hidden="true"><ArrowRight size={17} /></span>
+              </a>
+            ))}
+          </div>
+          <div className="consulting-services">
+            <div className="consulting-heading">
+              <div><div className="section-kicker">Business Consulting</div><h2>What we do to help<br /><span>your business grow.</span></h2></div>
+              <p>We work with you to understand your goals, find a clear direction, and turn good decisions into practical action.</p>
+            </div>
+            <div className="consulting-grid">
+              {consultingServices.map(({ icon: Icon, title, text }) => (
+                <article className="consulting-card" key={title}>
+                  <span className="consulting-icon"><Icon size={20} /></span>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
 
       <PortfolioShowcase />
 
