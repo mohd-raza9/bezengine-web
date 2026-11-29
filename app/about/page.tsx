@@ -52,8 +52,8 @@ const capabilities = [
 ]
 
 const founders = [
-  { name: 'Noman Khan', image: '/founder2.jpeg' },
-  { name: 'Mohammad Aman', image: '/founder1.jpeg' },
+  { name: 'Nauman', image: '/founder2.jpeg' },
+  { name: 'Taukeer', image: '/founder1.jpeg' },
 ]
 
 export default function AboutPage() {
@@ -110,7 +110,7 @@ export default function AboutPage() {
           <div className="about-story-copy">
             <span className="section-kicker">Our story</span>
             <h2>Making digital growth feel <span>within reach.</span></h2>
-            <p>BizEngine brings practical digital support together in one place. Founded by Noman Khan and Mohammad Aman, our goal is to help businesses find a clear path from their next idea to their next opportunity.</p>
+            <p>BizEngine brings practical digital support together in one place. Founded by Nauman and Taukeer, our goal is to help businesses find a clear path from their next idea to their next opportunity.</p>
             <p>Today, we make that journey simpler—with thoughtful solutions, open communication, and a focus on what helps each business move forward.</p>
           </div>
           <div className="about-people">
